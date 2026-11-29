@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de Média</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <h1 id="titulo">Calculadora de Média</h1>
+
+    <label for="nome">Nome do estudante</label>
+    <input id="nome" type="text">
+
+    <label for="nota1">Nota 1</label>
+    <input id="nota1" type="number" min="0" max="10">
+
+    <label for="nota2">Nota 2</label>
+    <input id="nota2" type="number" min="0" max="10">
+
+    <label for="nota3">Nota 3</label>
+    <input id="nota3" type="number" min="0" max="10">
+
+    <button id="calcular" type="button">Calcular</button>
+
+    <p id="resultado" aria-live="polite">Aguardando...</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
