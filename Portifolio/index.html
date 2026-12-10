@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yuri Lopes · Portfólio de Desenvolvimento de Interface</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Principal">
+    <span class="name">Yuri Lopes</span>
+    <a href="#trilha">Trilha</a><a href="#tecnologias">Tecnologias</a><a href="#testes">Testes</a><a href="#habilidades">Habilidades</a><a href="#contato">Contato</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>Interfaces que checam os dados antes de responder.</h1>
+      <p class="lead">Sou estudante de ADS. Este portfólio reúne meus exercícios de Desenvolvimento de Interface, do primeiro botão em JavaScript até formulários com Bootstrap e Vue.</p>
+      <div class="btns">
+        <a class="btn primary" href="#trilha">Ver os projetos</a>
+        <a class="btn ghost" href="https://github.com/yurilopesribeirodev/Desenvolvimento_Interface">Abrir repositório</a>
+      </div>
+    </div>
+    <div class="card demo">
+      <h2>Calculadora de média</h2>
+      <small>É o projeto da Aula 3, funcionando aqui. Teste com notas inválidas também.</small>
+      <form id="f" novalidate>
+        <label>Nome do estudante<input id="nome" type="text" autocomplete="off"></label>
+        <div class="row3">
+          <label>Nota 1<input id="n1" type="number" min="0" max="10" step="any" inputmode="decimal"></label>
+          <label>Nota 2<input id="n2" type="number" min="0" max="10" step="any" inputmode="decimal"></label>
+          <label>Nota 3<input id="n3" type="number" min="0" max="10" step="any" inputmode="decimal"></label>
+        </div>
+        <button type="submit">Calcular média</button>
+      </form>
+      <p id="out" role="status" aria-live="polite">Aguardando…</p>
+    </div>
+  </header>
+
+  <section id="trilha">
+    <h2>Trilha de aprendizado</h2>
+    <p class="sub">Cada etapa vem de uma pasta do repositório, na ordem em que os conceitos foram aparecendo.</p>
+    <ol class="trail">
+      <li>
+        <span class="when">Aula 1 · JavaScript</span>
+        <h3>Calculadora de quatro operações</h3>
+        <p>Lê dois números, converte texto em número e mostra soma, subtração, multiplicação e divisão. A divisão por zero é tratada com uma mensagem, em vez de devolver Infinity.</p>
+        <ul class="tags"><li>DOM</li><li>Eventos</li><li>Template strings</li></ul>
+      </li>
+      <li>
+        <span class="when">Aula 2 · JavaScript</span>
+        <h3>Verificador de idade e calculadora de média</h3>
+        <p>Validação de entrada com condicionais: campo vazio, número fora da faixa e idade não inteira recebem cada um a sua mensagem. O resultado usa aria-live para ser anunciado por leitores de tela.</p>
+        <ul class="tags"><li>Validação</li><li>Condicionais</li><li>Acessibilidade</li></ul>
+      </li>
+      <li>
+        <span class="when">Aula 3 · JavaScript</span>
+        <h3>Calculadora de média com registro de testes</h3>
+        <p>Funções separadas para calcular e classificar a média (Aprovado, Recuperação ou Reprovado), mais cinco casos de teste e capturas de tela como evidência. A demonstração no topo desta página usa essa mesma lógica.</p>
+        <ul class="tags"><li>Funções</li><li>Casos de teste</li><li>Evidências</li></ul>
+        <a href="https://github.com/yurilopesribeirodev/Desenvolvimento_Interface/tree/HEAD/JavaScript/aula03-javascript">Ver código da Aula 3</a>
+      </li>
+      <li>
+        <span class="when">Framework CSS</span>
+        <h3>Formulário com Bootstrap 5 e Vue 3</h3>
+        <p>Formulário responsivo com grade do Bootstrap, campos obrigatórios e média de duas notas. O Vue cuida do estado com v-model e do envio com @submit.prevent, e o resultado é formatado em pt-BR.</p>
+        <ul class="tags"><li>Bootstrap 5</li><li>Vue 3</li><li>Grid responsivo</li></ul>
+        <a href="https://github.com/yurilopesribeirodev/Desenvolvimento_Interface/tree/HEAD/FrameworkCss">Ver código do Framework CSS</a>
+      </li>
+      <li>
+        <span class="when">Projetos Web</span>
+        <h3>Laboratórios: cadastro e calculadora de operações</h3>
+        <p>O Lab 1 trabalha constantes, variáveis e tipos de dados com saída no console. O Lab 2 refaz a calculadora com HTML comentado linha a linha e estilos próprios.</p>
+        <ul class="tags"><li>const e let</li><li>HTML semântico</li><li>CSS</li></ul>
+        <a href="https://github.com/yurilopesribeirodev/Desenvolvimento_Interface/tree/HEAD/ProjetosWeb">Ver código dos laboratórios</a>
+      </li>
+      <li>
+        <span class="when">Portfólio</span>
+        <h3>Vitrine de projetos com busca e filtro</h3>
+        <p>A página inicial do repositório tem busca que ignora acentos e maiúsculas, filtro por categoria e contador de resultados, tudo com propriedades computadas do Vue.</p>
+        <ul class="tags"><li>Vue 3</li><li>Computed</li><li>Bootstrap 5</li></ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="tecnologias">
+    <h2>Tecnologias usadas</h2>
+    <p class="sub">Tudo o que aparece nos arquivos do repositório, com o lugar onde cada uma foi aplicada.</p>
+    <div class="skills">
+      <div class="card"><h3>HTML5</h3><p>Estrutura semântica (main, section, label, aria-live) em todos os exercícios.</p></div>
+      <div class="card"><h3>CSS3</h3><p>Estilos próprios nas calculadoras das Aulas 1 e 3 e nos Laboratórios.</p></div>
+      <div class="card"><h3>JavaScript (ES6)</h3><p>DOM, eventos, funções, arrow functions e template strings, sem biblioteca, nas Aulas 1 a 3.</p></div>
+      <div class="card"><h3>Bootstrap 5.3</h3><p>Grade responsiva e componentes de formulário, carregados por CDN, no Framework CSS e na vitrine.</p></div>
+      <div class="card"><h3>Vue 3</h3><p>Reatividade com v-model, v-for e computed, também por CDN, no Framework CSS e na vitrine.</p></div>
+      <div class="card"><h3>Git e GitHub</h3><p>Versionamento e publicação dos exercícios, com registro de testes em Markdown.</p></div>
+    </div>
+  </section>
+
+  <section id="testes" class="tests">
+    <h2>Testes da calculadora</h2>
+    <p class="sub">Estes são os cinco casos do arquivo registro-de-testes. O botão roda cada entrada pela função da página e compara com o esperado.</p>
+    <div class="card scroll">
+      <table>
+        <thead><tr><th>Caso</th><th>Entrada</th><th>Esperado</th><th>Resultado</th></tr></thead>
+        <tbody id="tb"></tbody>
+      </table>
+    </div>
+    <button id="run" type="button">Executar os 5 testes</button>
+    <p id="sum" role="status" aria-live="polite" style="color:var(--muted);margin:.8rem 0 0"></p>
+  </section>
+
+  <section id="habilidades">
+    <h2>O que pratiquei</h2>
+    <p class="sub">Resumo do que aparece no código do repositório.</p>
+    <div class="skills">
+      <div class="card"><h3>Estrutura e estilo</h3><p>HTML5 semântico, CSS próprio, Bootstrap 5 com grade responsiva.</p></div>
+      <div class="card"><h3>JavaScript</h3><p>DOM, eventos, funções, validação de entrada e tratamento de erros simples.</p></div>
+      <div class="card"><h3>Vue 3</h3><p>Estado reativo, v-model, v-for, propriedades computadas e métodos.</p></div>
+      <div class="card"><h3>Qualidade</h3><p>Rótulos ligados aos campos, aria-live nos resultados e testes com evidências.</p></div>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <span>Yuri Lopes · Estudante de ADS</span>
+    <a href="https://github.com/yurilopesribeirodev">github.com/yurilopesribeirodev</a>
+  </footer>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
